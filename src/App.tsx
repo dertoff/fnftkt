@@ -276,12 +276,7 @@ function App() {
   };
 
   const handleDownload = () => {
-    // Use AdBlueMedia content locker
-    if (typeof (window as any)._gD === 'function') {
-      (window as any)._gD();
-    } else {
-      showToast('Content locker loading...', 'info');
-    }
+    showToast('Downloads are temporarily unavailable. Please check back soon.', 'info');
   };
 
   return (
