@@ -276,12 +276,7 @@ function App() {
   };
 
   const handleDownload = () => {
-    // Use AdBlueMedia content locker
-    if (typeof (window as any)._gD === 'function') {
-      (window as any)._gD();
-    } else {
-      showToast('Content locker loading...', 'info');
-    }
+    showToast('Downloads coming soon!', 'info');
   };
 
   return (
@@ -300,7 +295,7 @@ function App() {
             </button>
             <img 
               src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fthumbnails%2F020%2F921%2F877%2Fsmall_2x%2Fjoystick-icon-in-gradient-colors-controller-signs-illustration-png.png&f=1&nofb=1&ipt=2aecb75066b6650f6f21b9881c558de8b4af7e8d0905e5decb21b38344cb9331" 
-              alt="Free MOD Games Logo" 
+              alt="Game Explorer Logo" 
               className="h-16 w-16 rounded-lg object-contain"
             />
             <button 
@@ -318,7 +313,7 @@ function App() {
             <Search className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 z-10" size={20} />
             <input
               type="text"
-              placeholder="Search for your favorite MOD game..."
+              placeholder="Search for games..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full bg-slate-700 bg-opacity-90 border border-slate-600 rounded-full py-3 pl-12 pr-4 text-white placeholder-gray-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-500 focus:ring-opacity-25 outline-none transition-all duration-200 shadow-lg"
@@ -330,7 +325,7 @@ function App() {
             <div className="w-10 h-10 bg-gradient-to-r from-amber-400 to-orange-500 rounded-full flex items-center justify-center shadow-lg shadow-amber-400/40">
               <Gamepad2 className="text-slate-800" size={24} />
             </div>
-            <h1 className="text-white text-2xl font-bold ml-4">Top MOD Games</h1>
+            <h1 className="text-white text-2xl font-bold ml-4">Game Explorer</h1>
           </div>
 
           {/* Games Grid */}
@@ -358,7 +353,7 @@ function App() {
                       }}
                     />
                     <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-amber-400 to-orange-500 text-slate-800 font-bold rounded-2xl px-3 py-1 text-sm border-4 border-slate-700 shadow-md">
-                      MOD
+                      GAME
                     </div>
                   </div>
                   <h3 className="text-white font-bold text-lg mb-2 truncate group-hover:text-amber-400 transition-colors">
@@ -382,23 +377,23 @@ function App() {
 
           {/* How It Works */}
           <section className="bg-gradient-to-br from-slate-800 to-slate-700 rounded-2xl p-8 shadow-xl mb-12 border border-slate-600">
-            <h2 className="text-amber-400 text-3xl font-bold text-center mb-8">How It Works</h2>
+            <h2 className="text-amber-400 text-3xl font-bold text-center mb-8">How it works</h2>
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 {
                   icon: <Download size={36} />,
                   title: "1. Select Your Game",
-                  description: "Browse our extensive collection of MOD APKs and choose your favorite game to download."
+                  description: "Browse the catalog and choose a game to view details."
                 },
                 {
                   icon: <Gift size={36} />,
-                  title: "2. Complete a Quick Offer",
-                  description: "Support our service by completing a brief, free sponsor offer. This unlocks your download!"
+                  title: "2. Explore details",
+                  description: "See platforms, size, and stats for each game in one place."
                 },
                 {
                   icon: <Play size={36} />,
-                  title: "3. Enjoy Your MOD!",
-                  description: "Once completed, your high-speed download will begin instantly. Install and play with unlimited features!"
+                  title: "3. Save favorites",
+                  description: "Coming soon: mark games you love and access them quickly."
                 }
               ].map((step, index) => (
                 <div key={index} className="text-center">
@@ -458,7 +453,7 @@ function App() {
                 className="bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-3 px-12 rounded-full shadow-lg shadow-blue-500/40 hover:shadow-blue-500/60 hover:-translate-y-1 transition-all duration-200 flex items-center justify-center mx-auto space-x-2"
               >
                 <Download size={20} />
-                <span>Download MOD</span>
+                <span>Get Game</span>
               </button>
             </div>
           </div>
@@ -492,7 +487,7 @@ function App() {
 
         {/* Footer */}
         <footer className="bg-gradient-to-r from-slate-800 to-slate-700 text-gray-300 py-6 px-4 text-center mt-12 shadow-lg border-t border-slate-600">
-          <p className="mb-2">© 2024 Free MOD Games. All rights reserved.</p>
+          <p className="mb-2">© 2024 Game Explorer. All rights reserved.</p>
           <div className="flex justify-center space-x-4 text-sm">
             <a href="#" className="text-blue-400 hover:text-amber-400 transition-colors">Privacy Policy</a>
             <span>|</span>
